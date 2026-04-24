@@ -365,6 +365,8 @@ async def health():
 if __name__ == "__main__":
     import uvicorn
 
+import utils.transport
+import utils.session
     print(f"Voice proxy → OpenCode at {OPENCODE_URL}")
     print(f"Agent: {AGENT}")
     print(f"Listening on http://0.0.0.0:{PORT}")
